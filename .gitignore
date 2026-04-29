@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Build artifacts
+*.safetensors
+models/
+calibrated/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Local env (do NOT publish secrets)
+.env
+*.local
+
+# Internal HALO references that don't belong in the public repo
+.halo/
+docs/internal/
+PUBLISH_CHECKLIST.md

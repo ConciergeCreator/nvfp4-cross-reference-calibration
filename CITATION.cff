@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: NVFP4 MoE Cross-Reference Calibration with Topological Imputation
+message: >-
+  If you use this method or code, please cite it as below.
+type: software
+authors:
+  - given-names: Christopher
+    family-names: Hildebrand
+    affiliation: BarHil LLC
+repository-code: 'https://github.com/BarHil/nvfp4-moe-recalibration'
+abstract: >-
+  Recovers usable per-expert input_scale tensors for sparse Mixture-of-Experts
+  language models quantized to NVFP4 with incomplete calibration coverage.
+  Two-stage method: (1) cross-reference merging between two independently
+  calibrated quantizations of the same base model; (2) topological imputation
+  for residual gaps via top-K weighted median of donor experts ranked by
+  gate-vector cosine similarity. Eliminates silent quality degradation from
+  default-1.0 fallback in MoE GEMM kernels.
+keywords:
+  - quantization
+  - NVFP4
+  - mixture-of-experts
+  - calibration
+  - inference
+  - language-models
+license: MIT
+version: 1.0.0
+date-released: '2026-04-29'
